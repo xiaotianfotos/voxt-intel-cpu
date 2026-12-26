@@ -1,3 +1,47 @@
+# Voxt 本地听写 · Intel CPU 视频版
+
+在 Windows 11 上对着麦克风说话，让 Voxt 把文字送到光标处。**Qwen3-ASR 0.6B** 在本机识别，默认用 CPU，也能让 Intel NPU 分担解码，独立显卡可以继续跑其他任务。
+
+**[下载听写包](https://github.com/xiaotianfotos/voxt-intel-cpu/releases/download/video-v1/Voxt-Intel-CPU-Win11.zip)**　·　[安装 Voxt Windows](https://github.com/sgl-project/sglang-omni/releases/tag/voxt-win-v2.2.1-beta.20261224.4)　·　[配置和排错](examples/voxt-intel-cpu/README.md)　·　[看实现](examples/voxt-intel-cpu/src/bridge.py)
+
+这是视频配套的非官方示例，按当前版本一次性发布，不承诺更新或适配后续版本。可以自行 fork 修改。下载上面的听写包就够了，无需编译整个仓库。
+
+## 选一个入口
+
+| 想怎么用 | 双击哪个文件 | 启动后看哪一行 |
+| --- | --- | --- |
+| 日常输入，优先低延迟 | **Start.cmd** | `Mode: CPU` |
+| 让 CPU 腾出更多时间，实验功能 | **Start-NPU.cmd** | `Mode: NPU` |
+
+**切换时先在旧窗口按 Ctrl+C，再打开另一个入口。** 地址和密钥通用，Voxt 只配置一次。NPU 模式由 CPU 处理声音，Intel NPU 解码。首次选择会额外生成模型副本和编译缓存，建议多留 2 GiB。设备或驱动不支持时会报错，请手动换回 CPU。
+
+## 第一次使用
+
+1. 准备 Windows 11 x64 和 Voxt。把听写包完整解压到一个短路径，例如 `D:\Voice`。
+2. 双击 **Start.cmd**。首次联网下载工具、独立 Python 环境和约 974 MB 的模型。等到出现 **Ready**，保持窗口开启。
+3. 停止录屏和屏幕共享，再打开 **Config.cmd**。在 Voxt 的语音识别模型中配置远程服务，按下表填写。测试连接、保存并选为听写模型。
+4. 先关闭云端润色和翻译。在记事本里点一下，使用 Voxt 设置中显示的听写快捷键，说一句话试试。下次使用只要打开 Voxt，任选上表一个入口。
+
+| Voxt 设置项 | 填写内容 |
+| --- | --- |
+| 服务 | Aliyun Bailian ASR（阿里云百炼） |
+| 模型 | `qwen3-asr-flash-realtime` |
+| 地址 | `ws://127.0.0.1:16783/api-ws/v1/realtime` |
+| API Key | `Config.cmd` 显示的本机密钥 |
+
+> **一定填完整本机地址。** 留空会使用服务商的云端地址。上表的服务名和模型名用来选择消息格式，实际运行的是本地 0.6B 模型。不要填云端密钥。已有百炼设置请先保留原值。
+
+## 这份 fork 改了什么
+
+示例位于 [`examples/voxt-intel-cpu`](examples/voxt-intel-cpu/)。Voxt 沿用原有的录音、快捷键和输入功能。本机服务接收音频，利用 OpenVINO GenAI 识别，再将预览与定稿传回 Voxt。没有修改 `Voxt/` 下的客户端源码、Go 依赖或上游 Python 环境。
+
+在 Intel Core Ultra 7 270K Plus 上，CPU 模式使用原版 Voxt 的 Go 代码按原速回放 5 段普通话录音，共 43.48 秒。首次出现文字的中位数为 **1.125 秒**，停说到客户端收到定稿的中位数为 **211 毫秒**。同组录音切换到 NPU 解码后，停说到定稿的中位数为 **368 毫秒**。这个计时不含麦克风、快捷键和写入编辑器。真实桌面输入效果请在自己的机器上确认。
+
+通信验证使用 [SGLang-Omni 的 Voxt Windows 版本 7dd81f3](https://github.com/sgl-project/sglang-omni/tree/7dd81f3590a0f1a94cf59bed495ff5984633c938/Voxt)。当前分支在本页前部增加视频使用说明，保留下方上游原文。[许可证](LICENSE) · [Voxt 署名及第三方声明](Voxt/NOTICE)
+
+<details>
+<summary>SGLang-Omni 上游原始 README</summary>
+
 <div align="center">
 <img src="https://raw.githubusercontent.com/sgl-project/sglang-omni/main/docs/_static/image/sgl-omni-logo.svg" alt="logo" width="400"></img>
 
@@ -114,3 +158,5 @@ If you use SGLang-Omni in your research, please cite our [technical overview](ht
 ## Acknowledgments
 
 SGLang-Omni builds on the SGLang ecosystem and on open model work from the TTS, speech, and omni-model communities. We thank the model teams, systems contributors, and partner organizations helping make open multimodal serving faster, more reliable, and easier to extend.
+
+</details>

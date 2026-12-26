@@ -1,0 +1,146 @@
+[
+ {
+  "Path": ".gitattributes",
+  "Revision": "53eb5e8bd95b00a1f44ec6ae18547dcbe188675c",
+  "Size": 2075,
+  "Sha256": "247a3cfc672484dd40bdf07af0f83ee7a4457e9a995dadb47eedc36c630103b6"
+ },
+ {
+  "Path": "README.md",
+  "Revision": "88d2b9bafd5bcfc896e0a257204485440276c9e3",
+  "Size": 5264,
+  "Sha256": "c423901c7e912cec1c4d09e56c99fc9817f411659fe28ecbc8c276884331d2d4"
+ },
+ {
+  "Path": "added_tokens.json",
+  "Revision": "88d2b9bafd5bcfc896e0a257204485440276c9e3",
+  "Size": 1566,
+  "Sha256": "de40784677cbd1843cabe5fbee078c7e042cd0b62155f0810af5a13842e5722a"
+ },
+ {
+  "Path": "chat_template.jinja",
+  "Revision": "88d2b9bafd5bcfc896e0a257204485440276c9e3",
+  "Size": 1099,
+  "Sha256": "a103579066642f0e035873f12de6046a1bbc909a7a2833732fda9fd6bc7c528d"
+ },
+ {
+  "Path": "config.json",
+  "Revision": "88d2b9bafd5bcfc896e0a257204485440276c9e3",
+  "Size": 5818,
+  "Sha256": "0ae9e1df4afb969a8861326ae111a59061cad420071850d0d51c42c55c1bfa4a"
+ },
+ {
+  "Path": "configuration.json",
+  "Revision": "88d2b9bafd5bcfc896e0a257204485440276c9e3",
+  "Size": 86,
+  "Sha256": "38a052799e44f23ab0eafcb31ffe9b05d9bca18d56c0a471cd99f788b9ffbbfa"
+ },
+ {
+  "Path": "generation_config.json",
+  "Revision": "88d2b9bafd5bcfc896e0a257204485440276c9e3",
+  "Size": 166,
+  "Sha256": "6c08a40147f01064958907e6d37bfa6cbd10676632f28f2f078e7954db1914df"
+ },
+ {
+  "Path": "merges.txt",
+  "Revision": "88d2b9bafd5bcfc896e0a257204485440276c9e3",
+  "Size": 1671853,
+  "Sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+ },
+ {
+  "Path": "openvino_audio_encoder_model.bin",
+  "Revision": "88d2b9bafd5bcfc896e0a257204485440276c9e3",
+  "Size": 192551008,
+  "Sha256": "fe551597867ee5cd578375df8b63e4866cabd4f18a731522dcd5ef7cda306d62"
+ },
+ {
+  "Path": "openvino_audio_encoder_model.xml",
+  "Revision": "88d2b9bafd5bcfc896e0a257204485440276c9e3",
+  "Size": 994014,
+  "Sha256": "806d6c248aecaacc827d9a0bcf80b5a4938a34eb35d165e4325d7cc08564b25c"
+ },
+ {
+  "Path": "openvino_config.json",
+  "Revision": "88d2b9bafd5bcfc896e0a257204485440276c9e3",
+  "Size": 470,
+  "Sha256": "f3b75f80fdaeddfc1a05c966bc2838356d9a8237f65b4065401cec30227c808f"
+ },
+ {
+  "Path": "openvino_detokenizer.bin",
+  "Revision": "88d2b9bafd5bcfc896e0a257204485440276c9e3",
+  "Size": 2190496,
+  "Sha256": "5d61185747c1da506c668eb78d79b2a4f3431b38a62c4ba53a5817cb7357bdb8"
+ },
+ {
+  "Path": "openvino_detokenizer.xml",
+  "Revision": "88d2b9bafd5bcfc896e0a257204485440276c9e3",
+  "Size": 6876,
+  "Sha256": "5514e7192fd9874f53c3e81e45ee36843d3d0d067c07300b8b58a71434ce86d2"
+ },
+ {
+  "Path": "openvino_language_model.bin",
+  "Revision": "88d2b9bafd5bcfc896e0a257204485440276c9e3",
+  "Size": 597735096,
+  "Sha256": "3857785cefc0968c061c2cd0a20af8998b273134afd01105da5f61895266f61a"
+ },
+ {
+  "Path": "openvino_language_model.xml",
+  "Revision": "88d2b9bafd5bcfc896e0a257204485440276c9e3",
+  "Size": 2819021,
+  "Sha256": "7d8cffa277e7044b09e55bd72693bdcf9b328f167c8e6bd2e3a3ca08484181e9"
+ },
+ {
+  "Path": "openvino_text_embeddings_model.bin",
+  "Revision": "88d2b9bafd5bcfc896e0a257204485440276c9e3",
+  "Size": 156038276,
+  "Sha256": "755b58100ab84125409842320826a9e937870c186c104fcdc0ad1b4cff928b4b"
+ },
+ {
+  "Path": "openvino_text_embeddings_model.xml",
+  "Revision": "88d2b9bafd5bcfc896e0a257204485440276c9e3",
+  "Size": 7278,
+  "Sha256": "268e2cccc3192ebafa5771194c35b6c8a0a8126fffc351ad5488f938797c8657"
+ },
+ {
+  "Path": "openvino_tokenizer.bin",
+  "Revision": "88d2b9bafd5bcfc896e0a257204485440276c9e3",
+  "Size": 5590756,
+  "Sha256": "5936405b99cd945152177ef598e1dd9c0220ec25b832c9da15cb771643249be3"
+ },
+ {
+  "Path": "openvino_tokenizer.xml",
+  "Revision": "88d2b9bafd5bcfc896e0a257204485440276c9e3",
+  "Size": 26768,
+  "Sha256": "8736b3192743c9a1b3faa78da62670ec06a38c97c0aceee666f0b89a626c2ce7"
+ },
+ {
+  "Path": "preprocessor_config.json",
+  "Revision": "88d2b9bafd5bcfc896e0a257204485440276c9e3",
+  "Size": 357,
+  "Sha256": "0443a40d411d3caad769e7b59971fa6eae75926ed4b7e337e60da909eb38c1f7"
+ },
+ {
+  "Path": "special_tokens_map.json",
+  "Revision": "88d2b9bafd5bcfc896e0a257204485440276c9e3",
+  "Size": 1008,
+  "Sha256": "7b376c510ccf9d88bb9bbee41dfc5052122e16e0dec1124a8d8983c59259a9f3"
+ },
+ {
+  "Path": "tokenizer.json",
+  "Revision": "88d2b9bafd5bcfc896e0a257204485440276c9e3",
+  "Size": 11429377,
+  "Sha256": "bd2a97b55c8f7f9c328c73ee9b9178771037e9f566dfca8e238a063d41cbac92"
+ },
+ {
+  "Path": "tokenizer_config.json",
+  "Revision": "88d2b9bafd5bcfc896e0a257204485440276c9e3",
+  "Size": 12488,
+  "Sha256": "784c92a0a81fbbc440afb89842f8c16c8da28dfb9ff381fcea585b84f4eed7d1"
+ },
+ {
+  "Path": "vocab.json",
+  "Revision": "88d2b9bafd5bcfc896e0a257204485440276c9e3",
+  "Size": 2776833,
+  "Sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+ }
+]

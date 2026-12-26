@@ -1,0 +1,26 @@
+@echo off
+rem Shared configuration for this process only.
+if not defined AI_ROOT if exist "D:\AI\" set "AI_ROOT=D:\AI"
+if not defined AI_ROOT set "AI_ROOT=%LOCALAPPDATA%\VoxtIntelCPU"
+if not defined VOXT_ENV set "VOXT_ENV=%AI_ROOT%\envs\voxt-intel-video-01"
+if not defined VOXT_STATE_DIR set "VOXT_STATE_DIR=%LOCALAPPDATA%\VoxtIntelCPU\state"
+set "VOICE_PY=%VOXT_ENV%\Scripts\python.exe"
+set "VOICE_MODEL=%AI_ROOT%\models\OpenVINO\Qwen3-ASR-0.6B-int8-ov"
+set "UV_CACHE_DIR=%AI_ROOT%\cache\uv"
+set "UV_PYTHON_INSTALL_DIR=%AI_ROOT%\envs\python"
+set "XDG_CACHE_HOME=%AI_ROOT%\cache"
+set "VOXT_NPU_CACHE=%AI_ROOT%\cache\voxt-video-v1\npu"
+set "NEO_CACHE_DIR=%AI_ROOT%\cache\voxt-video-v1\neo"
+set "TEMP=%AI_ROOT%\cache\tmp"
+set "TMP=%TEMP%"
+if not exist "%TEMP%\" mkdir "%TEMP%"
+if not exist "%TEMP%\" exit /b 1
+set "PYTHONNOUSERSITE=1"
+set "PYTHONPATH="
+set "PYTHONHOME="
+set "UV_NO_PROGRESS=1"
+set "PYTHONDONTWRITEBYTECODE=1"
+set "PYTHONUTF8=1"
+set "OPENVINO_TELEMETRY_DISABLED=1"
+set "DO_NOT_TRACK=1"
+exit /b 0

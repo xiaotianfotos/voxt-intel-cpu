@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+*.wav
+*.pcm
+*.dpapi
+*.log
+.env
+cache/
+models/
+envs/

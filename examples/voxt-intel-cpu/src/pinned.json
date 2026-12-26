@@ -1,0 +1,32 @@
+[
+  {
+    "name": "numpy",
+    "url": "https://files.pythonhosted.org/packages/36/fa/8c9210162ca1b88529ab76b41ba02d433fd54fecaf6feb70ef9f124683f1/numpy-2.2.6-cp312-cp312-win_amd64.whl",
+    "sha256": "c1f9540be57940698ed329904db803cf7a402f3fc200bfe599334c9bd84a40b2"
+  },
+  {
+    "name": "openvino",
+    "url": "https://storage.openvinotoolkit.org/wheels/nightly/openvino/openvino-2027.0.0.dev20261222-24478-cp312-cp312-win_amd64.whl",
+    "sha256": "f2ea09c1315b71c87acee6c3e01f913cb78fc839c0c9467c8a137a35ebde6842"
+  },
+  {
+    "name": "openvino-genai",
+    "url": "https://storage.openvinotoolkit.org/wheels/nightly/openvino-genai/openvino_genai-2027.0.0.0.dev20261222-3083-cp312-cp312-win_amd64.whl",
+    "sha256": "bea243fc8b5a58b6761c87652229fa041bd7df49d9dc57c193a87c9e80a3f8f9"
+  },
+  {
+    "name": "openvino-telemetry",
+    "url": "https://files.pythonhosted.org/packages/ce/1b/9d0d1df4de2a1980a79568a7f2609a75c905112b6af3bd184ae5e548696e/openvino_telemetry-2026.5.1-py3-none-any.whl",
+    "sha256": "84f5bebf40a70fd442c78fdd7b2c62087cee05594610c538c85917819a6a65cf"
+  },
+  {
+    "name": "openvino-tokenizers",
+    "url": "https://storage.openvinotoolkit.org/wheels/nightly/openvino-tokenizers/openvino_tokenizers-2027.0.0.0.dev20261222-py3-none-win_amd64.whl",
+    "sha256": "c263db7ace0f51bfbd67394b4de0e10c13463e307d96c775f470a23857420651"
+  },
+  {
+    "name": "websockets",
+    "url": "https://files.pythonhosted.org/packages/7d/71/abf2ebc3bbfa40f391ce1428c7168fb20582d0ff57019b69ea20fa698043/websockets-15.0.1-cp312-cp312-win_amd64.whl",
+    "sha256": "fcd5cf9e305d7b8338754470cf69cf81f420459dbae8a3b40cee57417f4614a7"
+  }
+]
